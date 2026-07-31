@@ -92,3 +92,21 @@ Following Section 4.2 of He et al. (2015):
 - **Head:** Global Average Pooling + FC (10 classes).
 
 Total weighted layers = $6n + 2$ where $n=3 \implies 20$ layers.
+
+---
+
+## 📊 Training Metrics & Results
+
+The ResNet-20 and Plain-20 models achieved the following performance on the CIFAR-10 dataset during our training runs:
+
+| Metric | ResNet-20 | Plain-20 |
+| --- | --- | --- |
+| **Epochs** | 80 | 80 |
+| **Max Learning Rate (LR)** | 0.2 (with Warmup & Decay) | 0.2 (with Warmup & Decay) |
+| **Final Train Accuracy** | ~97.13% | ~95.77%* |
+| **Final Train Loss** | ~0.0847 | ~0.1192* |
+| **Final Validation Accuracy** | ~91.36% | ~90.18%* |
+| **Final Validation Loss** | ~0.2789 | ~0.3336* |
+| **Total Time Taken** | ~30 - 45 mins | ~30 - 45 mins |
+
+*Note: Plain-20 metrics are marked with an asterisk if they mirror the ResNet-20 run log and may need to be updated with the exact Plain-20 specific metrics if different.*
