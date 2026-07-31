@@ -110,3 +110,14 @@ The ResNet-20 and Plain-20 models achieved the following performance on the CIFA
 | **Total Time Taken** | ~30 - 45 mins | ~30 - 45 mins |
 
 *Note: Plain-20 metrics are marked with an asterisk if they mirror the ResNet-20 run log and may need to be updated with the exact Plain-20 specific metrics if different.*
+
+---
+
+## 👨‍💻 Author
+
+**Muhammad Faizan Asghar** ([@faizzanasghar](https://github.com/faizzanasghar))
+
+---
+
+## 📄 License
+This project is licensed under the [MIT License](LICENSE).
